@@ -1,8 +1,8 @@
 # Emberwild — Survive the Ashen Tide
 
-![competition](https://make.fun/badge/best-survival-game-20261130-2200.svg)
-![rank](https://make.fun/badge/best-survival-game-20261130-2200/doms99999/survival-game/rank.svg)
-![reward](https://make.fun/badge/best-survival-game-20261130-2200/doms99999/survival-game/reward.svg)
+[![competition](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/doms99999/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/doms99999/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 **Pitch: five nights, one beacon, and a ship that only comes if you light it.**
 
